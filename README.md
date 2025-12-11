@@ -32,7 +32,7 @@ To run the analysis, open `ml_projet_final.ipynb` in a Jupyter Notebook environm
 
 ## Authors
 
-- **Mohssine Azzizi**
+- **Mohssine Azzizi/Oussama Hakik**
 
 
 
